@@ -1,0 +1,3 @@
+This is a test file to verify local git configuration.
+Commit should be authored by: Roy1462 <royshishupal1@gmail.com>
+
